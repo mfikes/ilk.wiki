@@ -1,5 +1,5 @@
 Welcome to the ilk wiki!
 
-Deploying a release:
+Cutting a release:
 
 1. `clj -Srepro -Spom`
